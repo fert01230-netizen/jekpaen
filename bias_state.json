@@ -1588,5 +1588,17 @@
     "since": 0,
     "trigger": null,
     "notified": false
+  },
+  "WCT-USDT-SWAP": {
+    "bias": "NEUTRAL",
+    "since": 0,
+    "trigger": null,
+    "notified": false
+  },
+  "PNUT-USDT-SWAP": {
+    "bias": "NEUTRAL",
+    "since": 0,
+    "trigger": null,
+    "notified": false
   }
 }
