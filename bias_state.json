@@ -363,7 +363,7 @@
     "bias": "SHORT",
     "since": 1795890790.2747133,
     "trigger": 29.6,
-    "notified": false
+    "notified": true
   },
   "PEPE-USDT-SWAP": {
     "bias": "SHORT",
@@ -375,7 +375,7 @@
     "bias": "SHORT",
     "since": 1795890790.73986,
     "trigger": 29.9,
-    "notified": false
+    "notified": true
   },
   "BONK-USDT-SWAP": {
     "bias": "LONG",
@@ -453,7 +453,7 @@
     "bias": "SHORT",
     "since": 1795863083.4853425,
     "trigger": 28.1,
-    "notified": false
+    "notified": true
   },
   "NOT-USDT-SWAP": {
     "bias": "SHORT",
@@ -489,13 +489,13 @@
     "bias": "SHORT",
     "since": 1795890798.8755825,
     "trigger": 26.2,
-    "notified": false
+    "notified": true
   },
   "ONE-USDT-SWAP": {
     "bias": "SHORT",
     "since": 1795890793.114784,
     "trigger": 29.9,
-    "notified": false
+    "notified": true
   },
   "RLS-USDT-SWAP": {
     "bias": "SHORT",
@@ -729,7 +729,7 @@
     "bias": "SHORT",
     "since": 1795890800.3300538,
     "trigger": 29.3,
-    "notified": false
+    "notified": true
   },
   "MOVE-USDT-SWAP": {
     "bias": "SHORT",
@@ -867,7 +867,7 @@
     "bias": "SHORT",
     "since": 1795890798.1702921,
     "trigger": 28.0,
-    "notified": false
+    "notified": true
   },
   "PIPPIN-USDT-SWAP": {
     "bias": "SHORT",
@@ -1551,7 +1551,7 @@
     "bias": "SHORT",
     "since": 1795863086.3564637,
     "trigger": 25.2,
-    "notified": false
+    "notified": true
   },
   "SKY-USDT-SWAP": {
     "bias": "NEUTRAL",
