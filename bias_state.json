@@ -615,7 +615,7 @@
     "bias": "SHORT",
     "since": 1795863088.6349041,
     "trigger": 29.0,
-    "notified": false
+    "notified": true
   },
   "ICX-USDT-SWAP": {
     "bias": "SHORT",
@@ -864,10 +864,10 @@
     "notified": false
   },
   "FOGO-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1795890798.1702921,
-    "trigger": 28.0,
-    "notified": true
+    "bias": "LONG",
+    "since": 1795989320.3203347,
+    "trigger": 72.0,
+    "notified": false
   },
   "PIPPIN-USDT-SWAP": {
     "bias": "SHORT",
