@@ -549,7 +549,7 @@
     "bias": "SHORT",
     "since": 1795890803.0493176,
     "trigger": 29.3,
-    "notified": false
+    "notified": true
   },
   "ANIME-USDT-SWAP": {
     "bias": "SHORT",
@@ -1359,7 +1359,7 @@
     "bias": "LONG",
     "since": 1795890803.2772436,
     "trigger": 70.4,
-    "notified": false
+    "notified": true
   },
   "API3-USDT-SWAP": {
     "bias": "NEUTRAL",
@@ -1596,6 +1596,12 @@
     "notified": false
   },
   "PNUT-USDT-SWAP": {
+    "bias": "NEUTRAL",
+    "since": 0,
+    "trigger": null,
+    "notified": false
+  },
+  "O-USDT-SWAP": {
     "bias": "NEUTRAL",
     "since": 0,
     "trigger": null,
