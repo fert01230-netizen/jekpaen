@@ -513,7 +513,7 @@
     "bias": "LONG",
     "since": 1796007589.8822722,
     "trigger": 70.8,
-    "notified": false
+    "notified": true
   },
   "ZORA-USDT-SWAP": {
     "bias": "LONG",
@@ -669,7 +669,7 @@
     "bias": "SHORT",
     "since": 1795863090.034254,
     "trigger": 17.0,
-    "notified": false
+    "notified": true
   },
   "CHZ-USDT-SWAP": {
     "bias": "SHORT",
@@ -834,10 +834,10 @@
     "notified": true
   },
   "BIGTIME-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1789210895.7332628,
-    "trigger": 70.8,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1796043483.3506544,
+    "trigger": 21.3,
+    "notified": false
   },
   "ETHFI-USDT": {
     "bias": "LONG",
