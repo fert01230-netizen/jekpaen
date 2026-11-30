@@ -393,7 +393,7 @@
     "bias": "SHORT",
     "since": 1795890795.809804,
     "trigger": 25.8,
-    "notified": false
+    "notified": true
   },
   "PUMP-USDT-SWAP": {
     "bias": "LONG",
@@ -510,10 +510,10 @@
     "notified": true
   },
   "TRIA-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1794668383.2986908,
-    "trigger": 20.9,
-    "notified": true
+    "bias": "LONG",
+    "since": 1796007589.8822722,
+    "trigger": 70.8,
+    "notified": false
   },
   "ZORA-USDT-SWAP": {
     "bias": "LONG",
@@ -867,7 +867,7 @@
     "bias": "LONG",
     "since": 1795989320.3203347,
     "trigger": 72.0,
-    "notified": false
+    "notified": true
   },
   "PIPPIN-USDT-SWAP": {
     "bias": "SHORT",
@@ -1422,9 +1422,9 @@
     "notified": false
   },
   "GRVT-USDT-SWAP": {
-    "bias": "NEUTRAL",
-    "since": 0,
-    "trigger": null,
+    "bias": "SHORT",
+    "since": 1796007589.6534204,
+    "trigger": 25.5,
     "notified": false
   },
   "AXIS-USDT-SWAP": {
