@@ -477,7 +477,7 @@
     "bias": "LONG",
     "since": 1796095687.6007004,
     "trigger": 74.2,
-    "notified": false
+    "notified": true
   },
   "USELESS-USDT-SWAP": {
     "bias": "LONG",
@@ -579,7 +579,7 @@
     "bias": "LONG",
     "since": 1796095687.0648139,
     "trigger": 71.5,
-    "notified": false
+    "notified": true
   },
   "XRP-USDT-SWAP": {
     "bias": "SHORT",
@@ -627,7 +627,7 @@
     "bias": "LONG",
     "since": 1796095685.4864562,
     "trigger": 73.1,
-    "notified": false
+    "notified": true
   },
   "PONS-USDT-SWAP": {
     "bias": "LONG",
@@ -654,10 +654,10 @@
     "notified": true
   },
   "BILL-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1794124597.8282568,
-    "trigger": 26.0,
-    "notified": true
+    "bias": "LONG",
+    "since": 1796161463.1402771,
+    "trigger": 73.5,
+    "notified": false
   },
   "OP-USDT-SWAP": {
     "bias": "LONG",
@@ -1617,6 +1617,6 @@
     "bias": "LONG",
     "since": 1796095686.7969582,
     "trigger": 75.8,
-    "notified": false
+    "notified": true
   }
 }
