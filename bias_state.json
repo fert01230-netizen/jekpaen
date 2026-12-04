@@ -468,10 +468,10 @@
     "notified": true
   },
   "MEW-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1795723646.7569354,
-    "trigger": 73.5,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1796408946.229595,
+    "trigger": 28.2,
+    "notified": false
   },
   "ARB-USDT-SWAP": {
     "bias": "LONG",
@@ -624,10 +624,10 @@
     "notified": false
   },
   "ZK-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1796095685.4864562,
-    "trigger": 73.1,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1796408949.1979814,
+    "trigger": 29.6,
+    "notified": false
   },
   "PONS-USDT-SWAP": {
     "bias": "LONG",
@@ -654,10 +654,10 @@
     "notified": false
   },
   "BILL-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1796161463.1402771,
-    "trigger": 73.5,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1796408951.351289,
+    "trigger": 28.7,
+    "notified": false
   },
   "OP-USDT-SWAP": {
     "bias": "LONG",
@@ -681,7 +681,7 @@
     "bias": "LONG",
     "since": 1796377822.836857,
     "trigger": 73.4,
-    "notified": false
+    "notified": true
   },
   "ZIL-USDT-SWAP": {
     "bias": "LONG",
@@ -837,7 +837,7 @@
     "bias": "LONG",
     "since": 1796377820.6762764,
     "trigger": 84.1,
-    "notified": false
+    "notified": true
   },
   "ETHFI-USDT": {
     "bias": "LONG",
