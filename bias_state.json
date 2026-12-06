@@ -399,7 +399,7 @@
     "bias": "SHORT",
     "since": 1796433052.7588723,
     "trigger": 18.7,
-    "notified": false
+    "notified": true
   },
   "FLOKI-USDT-SWAP": {
     "bias": "SHORT",
@@ -429,13 +429,13 @@
     "bias": "SHORT",
     "since": 1796433053.3278599,
     "trigger": 13.8,
-    "notified": false
+    "notified": true
   },
   "CP-USDT-SWAP": {
     "bias": "SHORT",
     "since": 1796433062.489623,
     "trigger": 15.2,
-    "notified": false
+    "notified": true
   },
   "HMSTR-USDT-SWAP": {
     "bias": "SHORT",
@@ -471,7 +471,7 @@
     "bias": "SHORT",
     "since": 1796408946.229595,
     "trigger": 28.2,
-    "notified": false
+    "notified": true
   },
   "ARB-USDT-SWAP": {
     "bias": "SHORT",
@@ -513,7 +513,7 @@
     "bias": "SHORT",
     "since": 1796433056.827678,
     "trigger": 16.1,
-    "notified": false
+    "notified": true
   },
   "ZORA-USDT-SWAP": {
     "bias": "LONG",
@@ -645,7 +645,7 @@
     "bias": "LONG",
     "since": 1796492590.4438808,
     "trigger": 77.9,
-    "notified": false
+    "notified": true
   },
   "ROBO-USDT-SWAP": {
     "bias": "SHORT",
@@ -687,7 +687,7 @@
     "bias": "SHORT",
     "since": 1796433057.3988664,
     "trigger": 15.2,
-    "notified": false
+    "notified": true
   },
   "MEGA-USDT-SWAP": {
     "bias": "LONG",
@@ -879,7 +879,7 @@
     "bias": "SHORT",
     "since": 1796433062.678486,
     "trigger": 6.5,
-    "notified": false
+    "notified": true
   },
   "NES-USDT-SWAP": {
     "bias": "SHORT",
@@ -1149,7 +1149,7 @@
     "bias": "LONG",
     "since": 1796513270.2803092,
     "trigger": 72.2,
-    "notified": false
+    "notified": true
   },
   "S-USDT-SWAP": {
     "bias": "LONG",
