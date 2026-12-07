@@ -390,10 +390,10 @@
     "notified": true
   },
   "IOST-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1795890795.809804,
-    "trigger": 25.8,
-    "notified": true
+    "bias": "LONG",
+    "since": 1796611348.3579726,
+    "trigger": 77.7,
+    "notified": false
   },
   "PUMP-USDT-SWAP": {
     "bias": "SHORT",
@@ -414,10 +414,10 @@
     "notified": true
   },
   "DOOD-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1794148707.412868,
-    "trigger": 29.1,
-    "notified": true
+    "bias": "LONG",
+    "since": 1796611349.5705874,
+    "trigger": 74.0,
+    "notified": false
   },
   "BOME-USDT-SWAP": {
     "bias": "SHORT",
@@ -513,7 +513,7 @@
     "bias": "LONG",
     "since": 1796592208.806219,
     "trigger": 73.6,
-    "notified": false
+    "notified": true
   },
   "ZORA-USDT-SWAP": {
     "bias": "LONG",
@@ -561,7 +561,7 @@
     "bias": "SHORT",
     "since": 1796433060.7279704,
     "trigger": 12.9,
-    "notified": false
+    "notified": true
   },
   "LINEA-USDT-SWAP": {
     "bias": "SHORT",
@@ -876,10 +876,10 @@
     "notified": true
   },
   "LAB-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1796433062.678486,
-    "trigger": 6.5,
-    "notified": true
+    "bias": "LONG",
+    "since": 1796611353.803876,
+    "trigger": 81.4,
+    "notified": false
   },
   "NES-USDT-SWAP": {
     "bias": "SHORT",
@@ -930,10 +930,10 @@
     "notified": true
   },
   "BLUR-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1795810159.1220312,
-    "trigger": 29.1,
-    "notified": true
+    "bias": "LONG",
+    "since": 1796611353.107527,
+    "trigger": 74.4,
+    "notified": false
   },
   "XORCL-USDT": {
     "bias": "NEUTRAL",
