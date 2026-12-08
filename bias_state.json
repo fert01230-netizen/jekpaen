@@ -396,10 +396,10 @@
     "notified": true
   },
   "PUMP-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1796433052.7588723,
-    "trigger": 18.7,
-    "notified": true
+    "bias": "LONG",
+    "since": 1796732834.1978486,
+    "trigger": 77.8,
+    "notified": false
   },
   "FLOKI-USDT-SWAP": {
     "bias": "SHORT",
@@ -435,7 +435,7 @@
     "bias": "LONG",
     "since": 1796694841.8454468,
     "trigger": 74.9,
-    "notified": false
+    "notified": true
   },
   "HMSTR-USDT-SWAP": {
     "bias": "SHORT",
