@@ -399,7 +399,7 @@
     "bias": "LONG",
     "since": 1796732834.1978486,
     "trigger": 77.8,
-    "notified": false
+    "notified": true
   },
   "FLOKI-USDT-SWAP": {
     "bias": "SHORT",
@@ -414,10 +414,10 @@
     "notified": true
   },
   "DOOD-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1796611349.5705874,
-    "trigger": 74.0,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1796773253.2405877,
+    "trigger": 27.9,
+    "notified": false
   },
   "BOME-USDT-SWAP": {
     "bias": "SHORT",
@@ -498,10 +498,10 @@
     "notified": true
   },
   "RLS-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1793755224.4053712,
-    "trigger": 26.8,
-    "notified": true
+    "bias": "LONG",
+    "since": 1796773251.9032357,
+    "trigger": 84.7,
+    "notified": false
   },
   "WLD-USDT-SWAP": {
     "bias": "SHORT",
@@ -534,10 +534,10 @@
     "notified": true
   },
   "ENA-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1796433058.5168405,
-    "trigger": 21.1,
-    "notified": true
+    "bias": "LONG",
+    "since": 1796773253.057181,
+    "trigger": 79.0,
+    "notified": false
   },
   "BICO-USDT-SWAP": {
     "bias": "LONG",
@@ -654,10 +654,10 @@
     "notified": true
   },
   "BILL-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1796408951.351289,
-    "trigger": 28.7,
-    "notified": true
+    "bias": "LONG",
+    "since": 1796773255.1988087,
+    "trigger": 76.2,
+    "notified": false
   },
   "OP-USDT-SWAP": {
     "bias": "LONG",
@@ -726,10 +726,10 @@
     "notified": true
   },
   "W-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1796592214.1936657,
-    "trigger": 71.3,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1796773257.6862028,
+    "trigger": 22.6,
+    "notified": false
   },
   "MOVE-USDT-SWAP": {
     "bias": "SHORT",
@@ -1140,10 +1140,10 @@
     "notified": true
   },
   "CORE-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1794668384.2047298,
-    "trigger": 23.7,
-    "notified": true
+    "bias": "LONG",
+    "since": 1796773258.5826223,
+    "trigger": 78.9,
+    "notified": false
   },
   "HBAR-USDT-SWAP": {
     "bias": "LONG",
@@ -1278,10 +1278,10 @@
     "notified": true
   },
   "ALGO-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1790605662.1150506,
-    "trigger": 70.9,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1796773257.1568084,
+    "trigger": 25.3,
+    "notified": false
   },
   "XDP-USDT-SWAP": {
     "bias": "LONG",
@@ -1630,5 +1630,11 @@
     "since": 1796645148.9830585,
     "trigger": 73.5,
     "notified": true
+  },
+  "TRUST-USDT-SWAP": {
+    "bias": "LONG",
+    "since": 1796773255.9221632,
+    "trigger": 73.4,
+    "notified": false
   }
 }
