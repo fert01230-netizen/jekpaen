@@ -612,10 +612,10 @@
     "notified": true
   },
   "KAT-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1796802931.6345582,
-    "trigger": 77.1,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1796961456.1740062,
+    "trigger": 29.6,
+    "notified": false
   },
   "ICX-USDT-SWAP": {
     "bias": "SHORT",
@@ -630,10 +630,10 @@
     "notified": true
   },
   "PONS-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1795778987.846351,
-    "trigger": 72.1,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1796961462.1374185,
+    "trigger": 28.5,
+    "notified": false
   },
   "ATH-USDT-SWAP": {
     "bias": "SHORT",
@@ -645,7 +645,7 @@
     "bias": "SHORT",
     "since": 1796900007.0319726,
     "trigger": 29.9,
-    "notified": false
+    "notified": true
   },
   "ROBO-USDT-SWAP": {
     "bias": "LONG",
@@ -834,10 +834,10 @@
     "notified": true
   },
   "BIGTIME-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1796377820.6762764,
-    "trigger": 84.1,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1796961465.252661,
+    "trigger": 23.7,
+    "notified": false
   },
   "ETHFI-USDT": {
     "bias": "LONG",
@@ -1281,7 +1281,7 @@
     "bias": "SHORT",
     "since": 1796773257.1568084,
     "trigger": 25.3,
-    "notified": false
+    "notified": true
   },
   "XDP-USDT-SWAP": {
     "bias": "LONG",
@@ -1446,9 +1446,9 @@
     "notified": false
   },
   "WOO-USDT-SWAP": {
-    "bias": "NEUTRAL",
-    "since": 0,
-    "trigger": null,
+    "bias": "LONG",
+    "since": 1796961458.1819575,
+    "trigger": 87.6,
     "notified": false
   },
   "LIGHT-USDT-SWAP": {
@@ -1638,6 +1638,12 @@
     "notified": true
   },
   "STRN-USDT-SWAP": {
+    "bias": "SHORT",
+    "since": 1796961461.167673,
+    "trigger": 28.7,
+    "notified": false
+  },
+  "UMA-USDT-SWAP": {
     "bias": "NEUTRAL",
     "since": 0,
     "trigger": null,
