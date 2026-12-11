@@ -837,7 +837,7 @@
     "bias": "SHORT",
     "since": 1796961465.252661,
     "trigger": 23.7,
-    "notified": false
+    "notified": true
   },
   "ETHFI-USDT": {
     "bias": "LONG",
@@ -1449,7 +1449,7 @@
     "bias": "LONG",
     "since": 1796961458.1819575,
     "trigger": 87.6,
-    "notified": false
+    "notified": true
   },
   "LIGHT-USDT-SWAP": {
     "bias": "NEUTRAL",
@@ -1647,6 +1647,12 @@
     "bias": "NEUTRAL",
     "since": 0,
     "trigger": null,
+    "notified": false
+  },
+  "AT-USDT-SWAP": {
+    "bias": "LONG",
+    "since": 1797020489.4674351,
+    "trigger": 79.3,
     "notified": false
   }
 }
