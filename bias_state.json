@@ -633,7 +633,7 @@
     "bias": "LONG",
     "since": 1797128265.5429502,
     "trigger": 70.1,
-    "notified": false
+    "notified": true
   },
   "ATH-USDT-SWAP": {
     "bias": "SHORT",
@@ -678,10 +678,10 @@
     "notified": true
   },
   "ACT-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1796377822.836857,
-    "trigger": 73.4,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1797178590.956836,
+    "trigger": 22.1,
+    "notified": false
   },
   "ZIL-USDT-SWAP": {
     "bias": "SHORT",
@@ -798,10 +798,10 @@
     "notified": true
   },
   "AEON-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1792689726.006133,
-    "trigger": 23.1,
-    "notified": true
+    "bias": "LONG",
+    "since": 1797178599.3391387,
+    "trigger": 70.1,
+    "notified": false
   },
   "F-USDT-SWAP": {
     "bias": "SHORT",
@@ -1092,10 +1092,10 @@
     "notified": true
   },
   "PI-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1789561710.156311,
-    "trigger": 21.4,
-    "notified": true
+    "bias": "LONG",
+    "since": 1797178597.8392408,
+    "trigger": 78.5,
+    "notified": false
   },
   "AKE-USDT-SWAP": {
     "bias": "SHORT",
@@ -1287,7 +1287,7 @@
     "bias": "SHORT",
     "since": 1797071889.5551991,
     "trigger": 21.6,
-    "notified": false
+    "notified": true
   },
   "CRV-USDT-SWAP": {
     "bias": "LONG",
@@ -1470,10 +1470,10 @@
     "notified": true
   },
   "INIT-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1795810164.0538456,
-    "trigger": 28.3,
-    "notified": true
+    "bias": "LONG",
+    "since": 1797178595.7317681,
+    "trigger": 92.9,
+    "notified": false
   },
   "TRX-USDT-SWAP": {
     "bias": "SHORT",
@@ -1650,12 +1650,18 @@
     "notified": false
   },
   "AT-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1797020489.4674351,
-    "trigger": 79.3,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1797178590.4373255,
+    "trigger": 18.9,
+    "notified": false
   },
   "BTW-USDT-SWAP": {
+    "bias": "NEUTRAL",
+    "since": 0,
+    "trigger": null,
+    "notified": false
+  },
+  "DATA-USDT-SWAP": {
     "bias": "NEUTRAL",
     "since": 0,
     "trigger": null,
