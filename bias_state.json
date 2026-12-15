@@ -369,7 +369,7 @@
     "bias": "SHORT",
     "since": 1797302355.7724068,
     "trigger": 27.4,
-    "notified": false
+    "notified": true
   },
   "SHIB-USDT-SWAP": {
     "bias": "SHORT",
@@ -399,7 +399,7 @@
     "bias": "SHORT",
     "since": 1797302356.9133224,
     "trigger": 24.0,
-    "notified": false
+    "notified": true
   },
   "FLOKI-USDT-SWAP": {
     "bias": "SHORT",
@@ -453,7 +453,7 @@
     "bias": "LONG",
     "since": 1797302356.6787827,
     "trigger": 86.6,
-    "notified": false
+    "notified": true
   },
   "NOT-USDT-SWAP": {
     "bias": "SHORT",
@@ -501,7 +501,7 @@
     "bias": "SHORT",
     "since": 1797302365.1891327,
     "trigger": 28.6,
-    "notified": false
+    "notified": true
   },
   "WLD-USDT-SWAP": {
     "bias": "SHORT",
@@ -627,7 +627,7 @@
     "bias": "SHORT",
     "since": 1797302364.9636009,
     "trigger": 27.1,
-    "notified": false
+    "notified": true
   },
   "PONS-USDT-SWAP": {
     "bias": "LONG",
@@ -879,7 +879,7 @@
     "bias": "SHORT",
     "since": 1797302368.8484185,
     "trigger": 19.0,
-    "notified": false
+    "notified": true
   },
   "NES-USDT-SWAP": {
     "bias": "SHORT",
@@ -1122,10 +1122,10 @@
     "notified": true
   },
   "EDEN-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1789653012.5913618,
-    "trigger": 70.7,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1797372384.9933045,
+    "trigger": 25.9,
+    "notified": false
   },
   "ONDO-USDT-SWAP": {
     "bias": "LONG",
