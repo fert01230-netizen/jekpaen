@@ -1059,7 +1059,7 @@
     "bias": "SHORT",
     "since": 1797302364.5092158,
     "trigger": 24.9,
-    "notified": false
+    "notified": true
   },
   "UB-USDT-SWAP": {
     "bias": "LONG",
@@ -1380,10 +1380,10 @@
     "notified": false
   },
   "CFX-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1791847718.4123487,
-    "trigger": 28.6,
-    "notified": true
+    "bias": "LONG",
+    "since": 1797414515.467683,
+    "trigger": 73.2,
+    "notified": false
   },
   "APR-USDT-SWAP": {
     "bias": "LONG",
