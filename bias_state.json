@@ -1125,7 +1125,7 @@
     "bias": "SHORT",
     "since": 1797372384.9933045,
     "trigger": 25.9,
-    "notified": false
+    "notified": true
   },
   "ONDO-USDT-SWAP": {
     "bias": "LONG",
@@ -1383,7 +1383,7 @@
     "bias": "LONG",
     "since": 1797414515.467683,
     "trigger": 73.2,
-    "notified": false
+    "notified": true
   },
   "APR-USDT-SWAP": {
     "bias": "LONG",
@@ -1425,7 +1425,7 @@
     "bias": "SHORT",
     "since": 1796007589.6534204,
     "trigger": 25.5,
-    "notified": false
+    "notified": true
   },
   "AXIS-USDT-SWAP": {
     "bias": "LONG",
