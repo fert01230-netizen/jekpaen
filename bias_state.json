@@ -429,7 +429,7 @@
     "bias": "LONG",
     "since": 1797534569.6421144,
     "trigger": 74.2,
-    "notified": false
+    "notified": true
   },
   "CP-USDT-SWAP": {
     "bias": "LONG",
@@ -447,7 +447,7 @@
     "bias": "LONG",
     "since": 1797534570.1104147,
     "trigger": 78.5,
-    "notified": false
+    "notified": true
   },
   "MEME-USDT-SWAP": {
     "bias": "LONG",
@@ -465,13 +465,13 @@
     "bias": "LONG",
     "since": 1797517029.0156193,
     "trigger": 72.7,
-    "notified": false
+    "notified": true
   },
   "MEW-USDT-SWAP": {
     "bias": "LONG",
     "since": 1797534571.5930123,
     "trigger": 70.3,
-    "notified": false
+    "notified": true
   },
   "ARB-USDT-SWAP": {
     "bias": "SHORT",
@@ -489,7 +489,7 @@
     "bias": "LONG",
     "since": 1797491488.979298,
     "trigger": 70.1,
-    "notified": false
+    "notified": true
   },
   "ONE-USDT-SWAP": {
     "bias": "LONG",
@@ -507,7 +507,7 @@
     "bias": "LONG",
     "since": 1797517030.288217,
     "trigger": 79.5,
-    "notified": false
+    "notified": true
   },
   "TRIA-USDT-SWAP": {
     "bias": "LONG",
@@ -525,7 +525,7 @@
     "bias": "LONG",
     "since": 1797534573.7882338,
     "trigger": 80.7,
-    "notified": false
+    "notified": true
   },
   "MON-USDT-SWAP": {
     "bias": "LONG",
@@ -573,19 +573,19 @@
     "bias": "LONG",
     "since": 1797534576.568242,
     "trigger": 71.2,
-    "notified": false
+    "notified": true
   },
   "ADA-USDT-SWAP": {
     "bias": "LONG",
     "since": 1797491492.049381,
     "trigger": 70.8,
-    "notified": false
+    "notified": true
   },
   "XRP-USDT-SWAP": {
     "bias": "LONG",
     "since": 1797534578.0229957,
     "trigger": 70.8,
-    "notified": false
+    "notified": true
   },
   "CHIP-USDT-SWAP": {
     "bias": "SHORT",
@@ -651,7 +651,7 @@
     "bias": "LONG",
     "since": 1797491488.412615,
     "trigger": 70.8,
-    "notified": false
+    "notified": true
   },
   "BILL-USDT-SWAP": {
     "bias": "LONG",
@@ -867,7 +867,7 @@
     "bias": "LONG",
     "since": 1797534575.1378798,
     "trigger": 74.3,
-    "notified": false
+    "notified": true
   },
   "PIPPIN-USDT-SWAP": {
     "bias": "SHORT",
@@ -1227,7 +1227,7 @@
     "bias": "LONG",
     "since": 1797534579.4570932,
     "trigger": 70.0,
-    "notified": false
+    "notified": true
   },
   "SOON-USDT-SWAP": {
     "bias": "LONG",
