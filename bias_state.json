@@ -396,10 +396,10 @@
     "notified": true
   },
   "PUMP-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1797302356.9133224,
-    "trigger": 24.0,
-    "notified": true
+    "bias": "LONG",
+    "since": 1797491483.7924128,
+    "trigger": 71.5,
+    "notified": false
   },
   "FLOKI-USDT-SWAP": {
     "bias": "SHORT",
@@ -486,10 +486,10 @@
     "notified": true
   },
   "TURBO-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1795890798.8755825,
-    "trigger": 26.2,
-    "notified": true
+    "bias": "LONG",
+    "since": 1797491488.979298,
+    "trigger": 70.1,
+    "notified": false
   },
   "ONE-USDT-SWAP": {
     "bias": "SHORT",
@@ -576,10 +576,10 @@
     "notified": true
   },
   "ADA-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1796433060.3447204,
-    "trigger": 15.9,
-    "notified": true
+    "bias": "LONG",
+    "since": 1797491492.049381,
+    "trigger": 70.8,
+    "notified": false
   },
   "XRP-USDT-SWAP": {
     "bias": "SHORT",
@@ -648,10 +648,10 @@
     "notified": true
   },
   "ROBO-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1797302366.1160347,
-    "trigger": 27.7,
-    "notified": true
+    "bias": "LONG",
+    "since": 1797491488.412615,
+    "trigger": 70.8,
+    "notified": false
   },
   "BILL-USDT-SWAP": {
     "bias": "LONG",
@@ -933,7 +933,7 @@
     "bias": "SHORT",
     "since": 1797302367.0341573,
     "trigger": 21.2,
-    "notified": false
+    "notified": true
   },
   "XORCL-USDT": {
     "bias": "NEUTRAL",
