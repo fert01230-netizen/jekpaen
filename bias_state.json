@@ -495,7 +495,7 @@
     "bias": "SHORT",
     "since": 1797302360.3862221,
     "trigger": 19.9,
-    "notified": false
+    "notified": true
   },
   "RLS-USDT-SWAP": {
     "bias": "SHORT",
@@ -651,7 +651,7 @@
     "bias": "SHORT",
     "since": 1797302366.1160347,
     "trigger": 27.7,
-    "notified": false
+    "notified": true
   },
   "BILL-USDT-SWAP": {
     "bias": "LONG",
