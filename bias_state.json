@@ -375,13 +375,13 @@
     "bias": "LONG",
     "since": 1797534567.2610533,
     "trigger": 73.4,
-    "notified": false
+    "notified": true
   },
   "BONK-USDT-SWAP": {
     "bias": "LONG",
     "since": 1797517024.0886004,
     "trigger": 74.2,
-    "notified": false
+    "notified": true
   },
   "SOPH-USDT-SWAP": {
     "bias": "LONG",
@@ -411,7 +411,7 @@
     "bias": "LONG",
     "since": 1797517024.8684678,
     "trigger": 72.3,
-    "notified": false
+    "notified": true
   },
   "DOOD-USDT-SWAP": {
     "bias": "SHORT",
@@ -423,7 +423,7 @@
     "bias": "LONG",
     "since": 1797534569.400189,
     "trigger": 74.4,
-    "notified": false
+    "notified": true
   },
   "DOGE-USDT-SWAP": {
     "bias": "LONG",
@@ -549,7 +549,7 @@
     "bias": "LONG",
     "since": 1797517033.752146,
     "trigger": 70.8,
-    "notified": false
+    "notified": true
   },
   "ANIME-USDT-SWAP": {
     "bias": "SHORT",
@@ -879,7 +879,7 @@
     "bias": "LONG",
     "since": 1797534581.1420298,
     "trigger": 77.0,
-    "notified": false
+    "notified": true
   },
   "NES-USDT-SWAP": {
     "bias": "SHORT",
