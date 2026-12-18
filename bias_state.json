@@ -462,10 +462,10 @@
     "notified": true
   },
   "GALA-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1797517029.0156193,
-    "trigger": 72.7,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1797633033.2243974,
+    "trigger": 23.4,
+    "notified": false
   },
   "MEW-USDT-SWAP": {
     "bias": "LONG",
@@ -1551,7 +1551,7 @@
     "bias": "LONG",
     "since": 1797602891.359509,
     "trigger": 79.5,
-    "notified": false
+    "notified": true
   },
   "SKY-USDT-SWAP": {
     "bias": "NEUTRAL",
