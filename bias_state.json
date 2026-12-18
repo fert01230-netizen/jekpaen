@@ -1122,10 +1122,10 @@
     "notified": true
   },
   "EDEN-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1797372384.9933045,
-    "trigger": 25.9,
-    "notified": true
+    "bias": "LONG",
+    "since": 1797602886.143797,
+    "trigger": 75.5,
+    "notified": false
   },
   "ONDO-USDT-SWAP": {
     "bias": "LONG",
@@ -1473,7 +1473,7 @@
     "bias": "LONG",
     "since": 1797534574.90049,
     "trigger": 76.6,
-    "notified": false
+    "notified": true
   },
   "TRX-USDT-SWAP": {
     "bias": "SHORT",
@@ -1548,10 +1548,10 @@
     "notified": true
   },
   "MMT-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1795863086.3564637,
-    "trigger": 25.2,
-    "notified": true
+    "bias": "LONG",
+    "since": 1797602891.359509,
+    "trigger": 79.5,
+    "notified": false
   },
   "SKY-USDT-SWAP": {
     "bias": "NEUTRAL",
