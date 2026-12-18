@@ -1125,7 +1125,7 @@
     "bias": "LONG",
     "since": 1797602886.143797,
     "trigger": 75.5,
-    "notified": false
+    "notified": true
   },
   "ONDO-USDT-SWAP": {
     "bias": "LONG",
