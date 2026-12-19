@@ -1272,10 +1272,10 @@
     "notified": true
   },
   "IRYS-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1795537299.6044111,
-    "trigger": 27.6,
-    "notified": true
+    "bias": "LONG",
+    "since": 1797722007.667892,
+    "trigger": 71.3,
+    "notified": false
   },
   "ALGO-USDT-SWAP": {
     "bias": "SHORT",
