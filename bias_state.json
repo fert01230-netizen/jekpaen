@@ -1224,10 +1224,10 @@
     "notified": true
   },
   "JELLYJELLY-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1797534579.4570932,
-    "trigger": 70.0,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1797711789.2925732,
+    "trigger": 10.2,
+    "notified": false
   },
   "SOON-USDT-SWAP": {
     "bias": "LONG",
