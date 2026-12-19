@@ -417,7 +417,7 @@
     "bias": "LONG",
     "since": 1797644396.3279326,
     "trigger": 70.4,
-    "notified": false
+    "notified": true
   },
   "BOME-USDT-SWAP": {
     "bias": "LONG",
@@ -561,13 +561,13 @@
     "bias": "LONG",
     "since": 1797644398.0173342,
     "trigger": 72.4,
-    "notified": false
+    "notified": true
   },
   "LINEA-USDT-SWAP": {
     "bias": "LONG",
     "since": 1797644400.5000107,
     "trigger": 70.3,
-    "notified": false
+    "notified": true
   },
   "RSR-USDT-SWAP": {
     "bias": "LONG",
