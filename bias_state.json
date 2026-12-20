@@ -1098,10 +1098,10 @@
     "notified": true
   },
   "AKE-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1797534568.2135367,
-    "trigger": 73.7,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1797772530.4998875,
+    "trigger": 25.7,
+    "notified": false
   },
   "MOODENG-USDT-SWAP": {
     "bias": "LONG",
@@ -1137,7 +1137,7 @@
     "bias": "LONG",
     "since": 1797750774.4275541,
     "trigger": 74.8,
-    "notified": false
+    "notified": true
   },
   "CORE-USDT-SWAP": {
     "bias": "LONG",
