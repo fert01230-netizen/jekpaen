@@ -465,7 +465,7 @@
     "bias": "SHORT",
     "since": 1797633033.2243974,
     "trigger": 23.4,
-    "notified": false
+    "notified": true
   },
   "MEW-USDT-SWAP": {
     "bias": "LONG",
@@ -498,10 +498,10 @@
     "notified": true
   },
   "RLS-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1797302365.1891327,
-    "trigger": 28.6,
-    "notified": true
+    "bias": "LONG",
+    "since": 1797731661.521942,
+    "trigger": 70.7,
+    "notified": false
   },
   "WLD-USDT-SWAP": {
     "bias": "LONG",
