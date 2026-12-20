@@ -1164,9 +1164,9 @@
     "notified": true
   },
   "LUNA-USDT-SWAP": {
-    "bias": "NEUTRAL",
-    "since": 0,
-    "trigger": null,
+    "bias": "LONG",
+    "since": 1797789092.8627,
+    "trigger": 76.9,
     "notified": false
   },
   "KMNO-USDT-SWAP": {
