@@ -372,10 +372,10 @@
     "notified": true
   },
   "SHIB-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1797534567.2610533,
-    "trigger": 73.4,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1797884453.2492862,
+    "trigger": 29.4,
+    "notified": false
   },
   "BONK-USDT-SWAP": {
     "bias": "SHORT",
@@ -390,16 +390,16 @@
     "notified": true
   },
   "IOST-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1796611348.3579726,
-    "trigger": 77.7,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1797884459.3963516,
+    "trigger": 25.1,
+    "notified": false
   },
   "PUMP-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1797491483.7924128,
-    "trigger": 71.5,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1797884454.3047752,
+    "trigger": 22.5,
+    "notified": false
   },
   "FLOKI-USDT-SWAP": {
     "bias": "SHORT",
@@ -420,10 +420,10 @@
     "notified": true
   },
   "BOME-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1797534569.400189,
-    "trigger": 74.4,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1797884456.1237543,
+    "trigger": 27.0,
+    "notified": false
   },
   "DOGE-USDT-SWAP": {
     "bias": "LONG",
@@ -444,10 +444,10 @@
     "notified": true
   },
   "PENGU-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1797534570.1104147,
-    "trigger": 78.5,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1797884457.2966435,
+    "trigger": 28.8,
+    "notified": false
   },
   "MEME-USDT-SWAP": {
     "bias": "SHORT",
@@ -504,10 +504,10 @@
     "notified": true
   },
   "WLD-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1797517030.288217,
-    "trigger": 79.5,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1797884463.2485814,
+    "trigger": 27.8,
+    "notified": false
   },
   "TRIA-USDT-SWAP": {
     "bias": "LONG",
@@ -564,10 +564,10 @@
     "notified": true
   },
   "LINEA-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1797644400.5000107,
-    "trigger": 70.3,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1797884462.2131188,
+    "trigger": 29.4,
+    "notified": false
   },
   "RSR-USDT-SWAP": {
     "bias": "SHORT",
