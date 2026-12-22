@@ -375,7 +375,7 @@
     "bias": "SHORT",
     "since": 1797884453.2492862,
     "trigger": 29.4,
-    "notified": false
+    "notified": true
   },
   "BONK-USDT-SWAP": {
     "bias": "SHORT",
@@ -393,7 +393,7 @@
     "bias": "SHORT",
     "since": 1797884459.3963516,
     "trigger": 25.1,
-    "notified": false
+    "notified": true
   },
   "PUMP-USDT-SWAP": {
     "bias": "SHORT",
@@ -423,7 +423,7 @@
     "bias": "SHORT",
     "since": 1797884456.1237543,
     "trigger": 27.0,
-    "notified": false
+    "notified": true
   },
   "DOGE-USDT-SWAP": {
     "bias": "LONG",
@@ -435,7 +435,7 @@
     "bias": "SHORT",
     "since": 1797825008.7047222,
     "trigger": 27.8,
-    "notified": false
+    "notified": true
   },
   "HMSTR-USDT-SWAP": {
     "bias": "SHORT",
@@ -489,7 +489,7 @@
     "bias": "SHORT",
     "since": 1797851835.9698822,
     "trigger": 29.8,
-    "notified": false
+    "notified": true
   },
   "ONE-USDT-SWAP": {
     "bias": "LONG",
@@ -573,7 +573,7 @@
     "bias": "SHORT",
     "since": 1797851839.3274863,
     "trigger": 28.3,
-    "notified": false
+    "notified": true
   },
   "ADA-USDT-SWAP": {
     "bias": "LONG",
@@ -834,9 +834,9 @@
     "notified": true
   },
   "BIGTIME-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1797825009.7682567,
-    "trigger": 70.8,
+    "bias": "SHORT",
+    "since": 1797929504.7688997,
+    "trigger": 29.2,
     "notified": false
   },
   "ETHFI-USDT": {
@@ -1101,7 +1101,7 @@
     "bias": "SHORT",
     "since": 1797772530.4998875,
     "trigger": 25.7,
-    "notified": false
+    "notified": true
   },
   "MOODENG-USDT-SWAP": {
     "bias": "LONG",
@@ -1227,7 +1227,7 @@
     "bias": "SHORT",
     "since": 1797711789.2925732,
     "trigger": 10.2,
-    "notified": false
+    "notified": true
   },
   "SOON-USDT-SWAP": {
     "bias": "LONG",
