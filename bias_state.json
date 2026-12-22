@@ -399,7 +399,7 @@
     "bias": "SHORT",
     "since": 1797884454.3047752,
     "trigger": 22.5,
-    "notified": false
+    "notified": true
   },
   "FLOKI-USDT-SWAP": {
     "bias": "SHORT",
@@ -447,7 +447,7 @@
     "bias": "SHORT",
     "since": 1797884457.2966435,
     "trigger": 28.8,
-    "notified": false
+    "notified": true
   },
   "MEME-USDT-SWAP": {
     "bias": "SHORT",
@@ -507,7 +507,7 @@
     "bias": "SHORT",
     "since": 1797884463.2485814,
     "trigger": 27.8,
-    "notified": false
+    "notified": true
   },
   "TRIA-USDT-SWAP": {
     "bias": "LONG",
@@ -525,13 +525,13 @@
     "bias": "SHORT",
     "since": 1797851837.567005,
     "trigger": 23.5,
-    "notified": false
+    "notified": true
   },
   "MON-USDT-SWAP": {
     "bias": "SHORT",
     "since": 1797811129.9498646,
     "trigger": 28.9,
-    "notified": false
+    "notified": true
   },
   "ENA-USDT-SWAP": {
     "bias": "LONG",
@@ -567,7 +567,7 @@
     "bias": "SHORT",
     "since": 1797884462.2131188,
     "trigger": 29.4,
-    "notified": false
+    "notified": true
   },
   "RSR-USDT-SWAP": {
     "bias": "SHORT",
@@ -837,7 +837,7 @@
     "bias": "SHORT",
     "since": 1797929504.7688997,
     "trigger": 29.2,
-    "notified": false
+    "notified": true
   },
   "ETHFI-USDT": {
     "bias": "LONG",
@@ -1131,7 +1131,7 @@
     "bias": "SHORT",
     "since": 1797811136.3448105,
     "trigger": 16.3,
-    "notified": false
+    "notified": true
   },
   "RESOLV-USDT-SWAP": {
     "bias": "SHORT",
