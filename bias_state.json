@@ -453,7 +453,7 @@
     "bias": "SHORT",
     "since": 1797851832.416032,
     "trigger": 25.9,
-    "notified": false
+    "notified": true
   },
   "NOT-USDT-SWAP": {
     "bias": "SHORT",
