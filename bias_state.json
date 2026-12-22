@@ -1134,10 +1134,10 @@
     "notified": false
   },
   "RESOLV-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1797750774.4275541,
-    "trigger": 74.8,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1797956172.413469,
+    "trigger": 24.1,
+    "notified": false
   },
   "CORE-USDT-SWAP": {
     "bias": "LONG",
@@ -1674,6 +1674,12 @@
     "notified": true
   },
   "FARTCOIN-USDT-SWAP": {
+    "bias": "NEUTRAL",
+    "since": 0,
+    "trigger": null,
+    "notified": false
+  },
+  "LAYER-USDT-SWAP": {
     "bias": "NEUTRAL",
     "since": 0,
     "trigger": null,
