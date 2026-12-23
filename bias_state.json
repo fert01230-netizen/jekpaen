@@ -381,7 +381,7 @@
     "bias": "SHORT",
     "since": 1797851830.8074539,
     "trigger": 29.0,
-    "notified": false
+    "notified": true
   },
   "SOPH-USDT-SWAP": {
     "bias": "LONG",
@@ -705,7 +705,7 @@
     "bias": "SHORT",
     "since": 1797851835.261121,
     "trigger": 22.2,
-    "notified": false
+    "notified": true
   },
   "ZAMA-USDT-SWAP": {
     "bias": "LONG",
@@ -1278,10 +1278,10 @@
     "notified": true
   },
   "ALGO-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1796773257.1568084,
-    "trigger": 25.3,
-    "notified": true
+    "bias": "LONG",
+    "since": 1797990238.6807199,
+    "trigger": 72.9,
+    "notified": false
   },
   "XDP-USDT-SWAP": {
     "bias": "LONG",
