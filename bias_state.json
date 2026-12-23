@@ -1281,7 +1281,7 @@
     "bias": "LONG",
     "since": 1797990238.6807199,
     "trigger": 72.9,
-    "notified": false
+    "notified": true
   },
   "XDP-USDT-SWAP": {
     "bias": "LONG",
