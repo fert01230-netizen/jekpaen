@@ -528,10 +528,10 @@
     "notified": true
   },
   "MON-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1797811129.9498646,
-    "trigger": 28.9,
-    "notified": true
+    "bias": "LONG",
+    "since": 1798039003.4805248,
+    "trigger": 72.3,
+    "notified": false
   },
   "ENA-USDT-SWAP": {
     "bias": "LONG",
@@ -1137,7 +1137,7 @@
     "bias": "SHORT",
     "since": 1797956172.413469,
     "trigger": 24.1,
-    "notified": false
+    "notified": true
   },
   "CORE-USDT-SWAP": {
     "bias": "LONG",
@@ -1602,9 +1602,9 @@
     "notified": false
   },
   "O-USDT-SWAP": {
-    "bias": "NEUTRAL",
-    "since": 0,
-    "trigger": null,
+    "bias": "SHORT",
+    "since": 1798039012.4668312,
+    "trigger": 28.2,
     "notified": false
   },
   "RE-USDT-SWAP": {
