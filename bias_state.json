@@ -1650,9 +1650,9 @@
     "notified": false
   },
   "AT-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1797178590.4373255,
-    "trigger": 18.9,
+    "bias": "LONG",
+    "since": 1798241084.548729,
+    "trigger": 81.8,
     "notified": false
   },
   "BTW-USDT-SWAP": {
@@ -1695,6 +1695,6 @@
     "bias": "LONG",
     "since": 1798225265.5826406,
     "trigger": 76.2,
-    "notified": false
+    "notified": true
   }
 }
