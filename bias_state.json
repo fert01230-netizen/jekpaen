@@ -378,10 +378,10 @@
     "notified": true
   },
   "BONK-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1797851830.8074539,
-    "trigger": 29.0,
-    "notified": true
+    "bias": "LONG",
+    "since": 1798202592.210485,
+    "trigger": 71.0,
+    "notified": false
   },
   "SOPH-USDT-SWAP": {
     "bias": "LONG",
@@ -588,10 +588,10 @@
     "notified": true
   },
   "CHIP-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1793328902.6774483,
-    "trigger": 26.9,
-    "notified": true
+    "bias": "LONG",
+    "since": 1798202599.6375134,
+    "trigger": 70.5,
+    "notified": false
   },
   "SUI-USDT-SWAP": {
     "bias": "SHORT",
@@ -696,9 +696,9 @@
     "notified": true
   },
   "CAP-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1797517037.2142453,
-    "trigger": 24.7,
+    "bias": "LONG",
+    "since": 1798202602.1784644,
+    "trigger": 76.7,
     "notified": false
   },
   "WLFI-USDT-SWAP": {
