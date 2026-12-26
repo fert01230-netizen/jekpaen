@@ -732,10 +732,10 @@
     "notified": true
   },
   "MOVE-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1795890796.742199,
-    "trigger": 27.7,
-    "notified": true
+    "bias": "LONG",
+    "since": 1798254611.0162697,
+    "trigger": 91.3,
+    "notified": false
   },
   "XMU-USDT": {
     "bias": "SHORT",
