@@ -642,10 +642,10 @@
     "notified": true
   },
   "STRK-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1797684714.765863,
-    "trigger": 73.7,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1798477374.4634585,
+    "trigger": 26.4,
+    "notified": false
   },
   "ROBO-USDT-SWAP": {
     "bias": "LONG",
