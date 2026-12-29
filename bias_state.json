@@ -513,7 +513,7 @@
     "bias": "SHORT",
     "since": 1798439237.8843653,
     "trigger": 28.5,
-    "notified": false
+    "notified": true
   },
   "ZORA-USDT-SWAP": {
     "bias": "SHORT",
@@ -642,9 +642,9 @@
     "notified": true
   },
   "STRK-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1798477374.4634585,
-    "trigger": 26.4,
+    "bias": "LONG",
+    "since": 1798561909.35048,
+    "trigger": 73.1,
     "notified": false
   },
   "ROBO-USDT-SWAP": {
@@ -930,10 +930,10 @@
     "notified": true
   },
   "BLUR-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1798095470.735596,
-    "trigger": 72.8,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1798561918.942222,
+    "trigger": 28.9,
+    "notified": false
   },
   "XORCL-USDT": {
     "bias": "NEUTRAL",
