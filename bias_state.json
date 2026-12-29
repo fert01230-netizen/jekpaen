@@ -459,7 +459,7 @@
     "bias": "SHORT",
     "since": 1798416854.0448618,
     "trigger": 26.2,
-    "notified": false
+    "notified": true
   },
   "GALA-USDT-SWAP": {
     "bias": "SHORT",
@@ -867,7 +867,7 @@
     "bias": "LONG",
     "since": 1798506177.4836235,
     "trigger": 78.7,
-    "notified": false
+    "notified": true
   },
   "PIPPIN-USDT-SWAP": {
     "bias": "LONG",
@@ -1696,5 +1696,11 @@
     "since": 1798225265.5826406,
     "trigger": 76.2,
     "notified": true
+  },
+  "AIXBT-USDT-SWAP": {
+    "bias": "NEUTRAL",
+    "since": 0,
+    "trigger": null,
+    "notified": false
   }
 }
