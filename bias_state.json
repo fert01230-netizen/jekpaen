@@ -405,7 +405,7 @@
     "bias": "LONG",
     "since": 1798686715.6277292,
     "trigger": 70.7,
-    "notified": false
+    "notified": true
   },
   "NEIRO-USDT-SWAP": {
     "bias": "LONG",
@@ -447,7 +447,7 @@
     "bias": "LONG",
     "since": 1798686716.7604377,
     "trigger": 74.0,
-    "notified": false
+    "notified": true
   },
   "MEME-USDT-SWAP": {
     "bias": "SHORT",
@@ -459,13 +459,13 @@
     "bias": "LONG",
     "since": 1798686717.643157,
     "trigger": 80.2,
-    "notified": false
+    "notified": true
   },
   "GALA-USDT-SWAP": {
     "bias": "LONG",
     "since": 1798686717.9996762,
     "trigger": 73.2,
-    "notified": false
+    "notified": true
   },
   "MEW-USDT-SWAP": {
     "bias": "LONG",
@@ -486,10 +486,10 @@
     "notified": true
   },
   "TURBO-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1798416860.9099255,
-    "trigger": 29.7,
-    "notified": true
+    "bias": "LONG",
+    "since": 1798713721.6657789,
+    "trigger": 77.1,
+    "notified": false
   },
   "ONE-USDT-SWAP": {
     "bias": "SHORT",
@@ -558,22 +558,22 @@
     "notified": true
   },
   "HOME-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1797644398.0173342,
-    "trigger": 72.4,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1798713722.387788,
+    "trigger": 21.7,
+    "notified": false
   },
   "LINEA-USDT-SWAP": {
     "bias": "LONG",
     "since": 1798686724.0533576,
     "trigger": 75.3,
-    "notified": false
+    "notified": true
   },
   "RSR-USDT-SWAP": {
     "bias": "LONG",
     "since": 1798686724.6036792,
     "trigger": 70.4,
-    "notified": false
+    "notified": true
   },
   "ADA-USDT-SWAP": {
     "bias": "LONG",
@@ -624,10 +624,10 @@
     "notified": false
   },
   "ZK-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1797302364.9636009,
-    "trigger": 27.1,
-    "notified": true
+    "bias": "LONG",
+    "since": 1798713728.389461,
+    "trigger": 71.6,
+    "notified": false
   },
   "PONS-USDT-SWAP": {
     "bias": "LONG",
@@ -1341,7 +1341,7 @@
     "bias": "LONG",
     "since": 1798671083.4852436,
     "trigger": 85.4,
-    "notified": false
+    "notified": true
   },
   "MANA-USDT-SWAP": {
     "bias": "NEUTRAL",
@@ -1704,6 +1704,12 @@
     "notified": false
   },
   "ACU-USDT-SWAP": {
+    "bias": "NEUTRAL",
+    "since": 0,
+    "trigger": null,
+    "notified": false
+  },
+  "POPCAT-USDT-SWAP": {
     "bias": "NEUTRAL",
     "since": 0,
     "trigger": null,
