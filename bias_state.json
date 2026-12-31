@@ -489,7 +489,7 @@
     "bias": "LONG",
     "since": 1798713721.6657789,
     "trigger": 77.1,
-    "notified": false
+    "notified": true
   },
   "ONE-USDT-SWAP": {
     "bias": "SHORT",
