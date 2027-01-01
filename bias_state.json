@@ -606,10 +606,10 @@
     "notified": true
   },
   "OL-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1796856630.7624874,
-    "trigger": 81.5,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1798830486.5359957,
+    "trigger": 23.7,
+    "notified": false
   },
   "KAT-USDT-SWAP": {
     "bias": "SHORT",
@@ -1137,7 +1137,7 @@
     "bias": "LONG",
     "since": 1798804512.7486625,
     "trigger": 73.1,
-    "notified": false
+    "notified": true
   },
   "CORE-USDT-SWAP": {
     "bias": "LONG",
