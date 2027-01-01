@@ -561,7 +561,7 @@
     "bias": "SHORT",
     "since": 1798713722.387788,
     "trigger": 21.7,
-    "notified": false
+    "notified": true
   },
   "LINEA-USDT-SWAP": {
     "bias": "LONG",
@@ -705,7 +705,7 @@
     "bias": "LONG",
     "since": 1798651662.3394032,
     "trigger": 80.4,
-    "notified": false
+    "notified": true
   },
   "ZAMA-USDT-SWAP": {
     "bias": "LONG",
@@ -1035,7 +1035,7 @@
     "bias": "LONG",
     "since": 1798686723.688107,
     "trigger": 72.3,
-    "notified": false
+    "notified": true
   },
   "GLM-USDT-SWAP": {
     "bias": "LONG",
