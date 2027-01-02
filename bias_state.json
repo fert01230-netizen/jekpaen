@@ -708,10 +708,10 @@
     "notified": true
   },
   "ZAMA-USDT-SWAP": {
-    "bias": "LONG",
-    "since": 1792079360.3736165,
-    "trigger": 71.9,
-    "notified": true
+    "bias": "SHORT",
+    "since": 1798873498.055227,
+    "trigger": 25.6,
+    "notified": false
   },
   "CNPY-USDT-SWAP": {
     "bias": "LONG",
@@ -837,7 +837,7 @@
     "bias": "SHORT",
     "since": 1798850333.1629138,
     "trigger": 27.6,
-    "notified": false
+    "notified": true
   },
   "ETHFI-USDT": {
     "bias": "LONG",
@@ -1224,10 +1224,10 @@
     "notified": true
   },
   "JELLYJELLY-USDT-SWAP": {
-    "bias": "SHORT",
-    "since": 1797711789.2925732,
-    "trigger": 10.2,
-    "notified": true
+    "bias": "LONG",
+    "since": 1798873501.5915267,
+    "trigger": 76.6,
+    "notified": false
   },
   "SOON-USDT-SWAP": {
     "bias": "LONG",
@@ -1545,7 +1545,7 @@
     "bias": "SHORT",
     "since": 1798850341.8673713,
     "trigger": 22.5,
-    "notified": false
+    "notified": true
   },
   "MMT-USDT-SWAP": {
     "bias": "LONG",
@@ -1719,6 +1719,12 @@
     "bias": "NEUTRAL",
     "since": 0,
     "trigger": null,
+    "notified": false
+  },
+  "AVNT-USDT-SWAP": {
+    "bias": "LONG",
+    "since": 1798873494.835904,
+    "trigger": 79.4,
     "notified": false
   }
 }
